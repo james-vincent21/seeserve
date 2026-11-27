@@ -1,6 +1,6 @@
 <div align="center">
 
-# SeeServe
+# SeeServe - Ai
 
 ### See the need, serve the guest.
 
